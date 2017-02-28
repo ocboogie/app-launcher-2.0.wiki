@@ -1,5 +1,3 @@
-# Grid
-
 A grid is pretty much a folder
 
 
