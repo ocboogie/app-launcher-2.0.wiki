@@ -7,3 +7,4 @@ Properties (* means it's mandatory):
 |-----------|-----------------|-------------------------------------------------|
 | `buttons` | array/buttons * | The buttons in the grid                         |
 | `colors`  | array/colors    | Randomly picks one of these colors in this grid |
+| `style`   | object/css      | Custom CSS                                      |
