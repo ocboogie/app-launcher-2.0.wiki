@@ -10,3 +10,4 @@ Look in [config.example.json](https://github.com/ocboogie/app-launcher-2.0/blob/
 | `colors`      | array/colors                                                                                   | Randomly picks one of these colors |
 | `rootGrid`    | Grid                                                                                           | The main grid that loads           |
 | `windowsSize` | number                                                                                         | The size of the window             |
+| `showHidden`  | boolean                                                                                        | Show hidden folders                |
